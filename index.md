@@ -5,7 +5,7 @@ title: Cycle 22
 
 # Cycle 22
 
-Welcome to the Cycle 22 site for i.c.stars Milwaukee.
+Welcome to the Cycle 22 site for i.c.stars | Milwaukee.
 
 Everything for the cycle lives in one place. There is no separate site for each
 team. Teams are GitHub Teams, and everyone reads the same pages.

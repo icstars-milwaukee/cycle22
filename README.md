@@ -1,6 +1,6 @@
 # Cycle 22
 
-This is the one repository for i.c.stars Milwaukee Cycle 22.
+This is the one repository for i.c.stars | Milwaukee Cycle 22.
 
 Everything for the cycle lives here. There is no separate repository and no
 separate folder for each team. Teams are GitHub Teams, and everyone works in

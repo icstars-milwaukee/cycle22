@@ -1,0 +1,83 @@
+---
+---
+
+@import "{{ site.theme }}";
+
+/*
+  i.c.stars | Milwaukee brand colours, taken from icstars.org:
+    navy    #262e44  - headings and body text
+    crimson #ce0d42  - links and accents
+  Both pass WCAG AA on white (navy 13.5:1, crimson 5.6:1).
+*/
+
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Raleway:wght@400;600&display=swap");
+
+$ics-navy: #262e44;
+$ics-crimson: #ce0d42;
+$ics-rule: #e0dede;
+
+body {
+  color: $ics-navy;
+  font-family: Raleway, "Helvetica Neue", Arial, sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6,
+header h1, header h2 {
+  color: $ics-navy;
+  font-family: Montserrat, "Helvetica Neue", Arial, sans-serif;
+  font-weight: 700;
+}
+
+/* A crimson rule under each section heading, the way icstars.org marks sections. */
+section h2 {
+  border-bottom: 3px solid $ics-crimson;
+  padding-bottom: 0.3rem;
+}
+
+a,
+a:visited {
+  color: $ics-crimson;
+}
+
+a:hover,
+a:focus {
+  color: $ics-navy;
+  text-decoration: underline;
+}
+
+/* The logo sits above the site title in the sidebar; keep it readable on small screens. */
+header img.logo,
+header a img {
+  max-width: 100%;
+  height: auto;
+  margin-bottom: 1rem;
+}
+
+header p.view a {
+  color: $ics-crimson;
+}
+
+table th {
+  background: $ics-navy;
+  color: #fff;
+  font-family: Montserrat, "Helvetica Neue", Arial, sans-serif;
+}
+
+table tr:nth-child(odd) td {
+  background: #f6f6f6;
+}
+
+table td,
+table th {
+  border: 1px solid $ics-rule;
+}
+
+blockquote {
+  border-left: 4px solid $ics-crimson;
+  color: $ics-navy;
+}
+
+footer {
+  border-top: 1px solid $ics-rule;
+  padding-top: 1rem;
+}

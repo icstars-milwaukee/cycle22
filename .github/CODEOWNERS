@@ -1,0 +1,4 @@
+# Staff review every change by default.
+# The team below is created as part of repo setup; until it exists, GitHub
+# simply does not assign a reviewer.
+* @icstars-milwaukee/cycle22-rfp-staff
